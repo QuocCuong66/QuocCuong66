@@ -214,11 +214,13 @@ Projects → Experiments → Open Source → Learning → Growth
 
 ##  Let's Connect
 If you're working on something interesting, feel free to reach out.
-
 ---
 ## Contact with me:
-<b> GMAIL:  hungcuonganuyen3@gmail.com </b>
-<b> PHONE:  0797479575 </b>
+
+GMAIL:  hungcuonganuyen3@gmail.com
+
+PHONE:  0797479575
+
 ---
 
 ## ⭐ Thanks for visiting!
