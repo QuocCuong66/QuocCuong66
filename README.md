@@ -200,19 +200,14 @@ Projects → Experiments → Open Source → Learning → Growth
 ##  Areas I'm Interested In
 
 ```text
-AI Engineering
-Artificial Intelligence
-Machine Learning
-Computer Vision
-Natural Language Processing
-Information Retrieval
-Semantic Search
-AI Agents
-Automation
-Backend Engineering
-Web Development
-Developer Tools
-EdTech
++ AI Engineering
++ Artificial Intelligence
++ Machine Learning
++ Computer Vision
++ Natural Language Processing
++ Information Retrieval
++ Semantic Search
++ AI Agents
 ```
 
 ---
@@ -221,10 +216,9 @@ EdTech
 If you're working on something interesting, feel free to reach out.
 
 ---
----
 ## Contact with me:
-<b> GMAIL: </b> hungcuonganuyen3@gmail.com
-<b> PHONE: </b> 0797479575
+<b> GMAIL:  hungcuonganuyen3@gmail.com </b>
+<b> PHONE:  0797479575 </b>
 ---
 
 ## ⭐ Thanks for visiting!
