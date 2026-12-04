@@ -1,263 +1,249 @@
-<div align="center"> <img src="assets/hero.svg" alt="Phạm Quốc Cường, AI Engineer" width="100%"/> <br/>
+<div align="center">
 
-### AI Engineer in Training • Software Developer • Builder
+<img src="hero.svg" alt="Phạm Quốc Cường, AI Engineer" width="100%"/>
 
-> **I don't just use AI. I build with it, and I want to understand how it works from the inside.**
+<br/>
 
-I'm a developer focused on **Artificial Intelligence, AI Agents, Computer Vision, and intelligent automation**, backed by a solid foundation in web and backend development.
+<a href="https://github.com/QuocCuong66"><img src="https://img.shields.io/badge/GITHUB-QuocCuong66-181717?style=for-the-badge" alt="GitHub"/></a>
+<a href="https://aurarobot.id.vn"><img src="https://img.shields.io/badge/WEBSITE-aurarobot.id.vn-0ea5e9?style=for-the-badge" alt="Website"/></a>
+<a href="mailto:quoccuong@aurarobot.id.vn"><img src="https://img.shields.io/badge/EMAIL-quoccuong@aurarobot.id.vn-0f766e?style=for-the-badge" alt="Email"/></a>
 
-I turn AI research ideas into working products: assistants that see the screen, understand language, retrieve the right knowledge, and take action.
+<br/><br/>
 
-My direction is clear: become an **AI Engineer** who can design, train, evaluate, and ship AI systems, not just call APIs.
+<img src="strip.svg" alt="Focus, core stack, venture" width="100%"/>
 
----
+</div>
 
-## About Me
+<br/>
 
-* + Studying and building **LLM, Vision-Language Model, and RAG** based applications
-* + Designing **AI agents** that reason, use tools, and complete real tasks
-* + Working with **Computer Vision and Multimodal AI** (screen understanding, voice, images)
-* + Using **vector databases and embeddings** for semantic search and grounded answers
-* + Backend and web foundation in **Python, Node.js, FastAPI** to deploy AI as real products
-* + Long-term goal: build meaningful products powered by AI
-* + Always curious about how AI can solve real problems
+## Overview
 
-```text
-Learn → Build → Break → Understand → Improve → Repeat
-```
+I am an AI engineer in training who builds systems that **see, listen, decide, and act**. My work centers on vision-language models, voice interfaces, and GUI automation, and on turning those pieces into software that does real work on a real computer.
 
----
+I study Information Technology at HCMUTE and run **Aura Robot**, a company building an assistant that automates computer tasks and controls smart-home devices. I care less about demos and more about whether a system keeps working after the demo ends.
 
-## Tech Stack
+<br/>
 
-### Languages
+## Engineering Focus
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### AI / ML Frameworks
+**Multimodal Agents**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+Agents that read the screen with vision-language models, take voice instructions, and execute actions through GUI automation.
 
-### LLMs & AI Agents
+</td>
+<td width="50%" valign="top">
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+**Retrieval and Reasoning**
 
-### Web & Backend (to ship AI products)
+Embedding-based search over private data with vector databases, grounded answers with RAG, and agent workflows built as explicit graphs.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Tools & Platforms
+**Applied Machine Learning**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+Training and evaluating models in PyTorch and TensorFlow, with a bias toward problems that have a measurable outcome.
 
----
+</td>
+<td width="50%" valign="top">
 
-### AI Focus Areas
+**Edge and Robotics**
 
-* AI-powered assistants and copilots
-* Computer Vision and Vision-Language Models
-* Semantic Search and Embeddings
-* Vector Databases
-* Retrieval-Augmented Generation (RAG)
-* AI Agents and tool use
-* Multimodal AI (vision + voice + text)
+Connecting software intelligence to physical devices through microcontrollers and smart-home protocols.
 
----
+</td>
+</tr>
+</table>
 
-##  Featured Projects
+<br/>
 
-### + AI & Intelligent Agent Projects
+## Technical Stack
 
-Systems that perceive, reason, and act. This is the core of my work:
+| Domain | Tools |
+| :-- | :-- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=555&color=F7DF1E) |
+| **ML / Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&labelColor=555&color=FFD21E) |
+| **LLM and Agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square) |
+| **Vector Search** | ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) |
+| **Automation** | ![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-3776AB?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square) |
+| **Backend and Data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square) |
+| **Robotics / IoT** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square) |
 
-```text
-Computer Vision
-      ↓
-      AI
-      ↓
-Information Retrieval
-      ↓
-Decision Making
-      ↓
-Automation
-```
+<br/>
 
-My current focus:
+## Featured Systems
 
-* **Vision-language agents** that understand what is on screen and decide the next step
-* **Voice-driven assistants** that turn spoken commands into actions
-* **RAG pipelines** that ground model answers in real data
-* **Agent workflows** built as explicit, debuggable graphs
-* **AI for monitoring**, using models to detect warning signals from sensor and video data
+### `SYS_01` &nbsp; Aura Robot: Computer and Smart-Home Assistant
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-###  Automation Systems
+**Perception and Control**
 
-AI-driven workflows that connect:
+- **Voice input:** spoken commands converted into structured tasks.
+- **Screen understanding:** vision-language models interpret what is on screen.
+- **GUI execution:** actions carried out through desktop automation.
 
-```text
-Data
- ↓
-AI Processing
- ↓
-Decision
- ↓
-Automation
- ↓
-Result
-```
+</td>
+<td width="50%" valign="top">
 
-I use AI to automate repetitive workflows and turn complex processes into reliable systems.
+**Product Direction**
 
----
+- **Smart-home control:** one assistant for the computer and connected devices.
+- **Company:** founded 08/10/2026, website at [aurarobot.id.vn](https://aurarobot.id.vn).
+- **Repo:** [`UI-Robot-Assistant`](https://github.com/QuocCuong66/UI-Robot-Assistant)
 
-###  DGNL MAPSTUDY
+</td>
+</tr>
+</table>
 
-A web-based learning platform designed to support students preparing for the **Vietnamese Competency Assessment (ĐGNL)**, and a testbed for bringing AI into education.
+### `SYS_02` &nbsp; Voice-Vision Desktop Agent
 
-**Focus:**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-* + Learning resources
-* + Structured study experience
-* + Web application development
-* + Interactive user interface
+**Pipeline**
 
-**Technologies:** HTML • CSS • JavaScript • Web Development
+- **Listen:** voice command captured and transcribed.
+- **See:** Gemini Vision reads the current screen state.
+- **Act:** the agent decides and executes the next GUI step.
 
----
+</td>
+<td width="50%" valign="top">
 
-## What I'm Learning
+**Why It Matters**
 
-```text
-                         AI ENGINEERING
-                               │
-          ┌────────────────────┼────────────────────┐
-          ↓                    ↓                    ↓
-   Models & Training      LLM Systems         Retrieval & Agents
-          │                    │                    │
-      PyTorch              Prompting             LangChain
-     TensorFlow          Fine-tuning             LangGraph
-    Hugging Face          Evaluation             Qdrant / Chroma
- Computer Vision        Multimodal AI            FAISS / RAG
-```
+- Works on any application with a visible interface, with no per-app integration.
+- Repo: [`application-assistant-`](https://github.com/QuocCuong66/application-assistant-)
 
-### AI Knowledge
+</td>
+</tr>
+</table>
 
-* **Machine Learning:** supervised learning, model training and evaluation
-* **Deep Learning:** neural networks with PyTorch and TensorFlow
-* **Computer Vision:** image and video understanding, vision-language models
-* **NLP and LLMs:** transformers, prompting, embeddings, Hugging Face ecosystem
-* **RAG and Semantic Search:** chunking, embeddings, vector indexes, retrieval quality
-* **AI Agents:** tool use, planning, multi-step workflows with LangGraph and LangChain
+### `SYS_03` &nbsp; Fall and Stroke Warning System
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-##  My Development Philosophy
+**Scope**
 
-> **Build first. Understand deeply. Improve continuously.**
+- Student research project at HCMUTE (NCKH 2027).
+- A monitoring model that raises early warnings for falls and stroke signs.
 
-I believe the fastest way to grow as an AI engineer is not to memorize frameworks, but to **build real AI systems, hit real failures, and understand why models behave the way they do**.
+</td>
+<td width="50%" valign="top">
 
-Every project is an opportunity to learn something new.
+**Status**
 
-```text
-Idea
- ↓
-Prototype
- ↓
-Problem
- ↓
-Debug
- ↓
-Understand
- ↓
-Improve
- ↓
-Ship 
-```
+- Team project with a conference-level target.
+- Repo: [`Project-monitoring-model`](https://github.com/QuocCuong66/Project-monitoring-model)
 
----
+</td>
+</tr>
+</table>
 
-## GitHub Activity
+### `SYS_04` &nbsp; SmartRoute: Route Recommendation Engine
 
-I use GitHub not only as a place to store code, but as a record of my learning journey.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```text
-Projects → Experiments → Open Source → Learning → Growth
-```
+**Implementation**
 
----
+- C++17 console application.
+- Built for a Data Structures and Algorithms plus OOP course.
 
-##  2026 Goals
+</td>
+<td width="50%" valign="top">
 
-* + Understand AI systems below the API layer and grow into a strong AI engineer
-* + Build practical AI applications and agents that people actually use
-* + Go deep on semantic search, RAG, and information retrieval
-* + Strengthen Computer Vision and multimodal AI skills
-* + Build reliable, well-evaluated AI automation systems
-* + Create projects that solve real problems
-* + Become a better problem solver and system designer
+**Focus**
 
----
+- Algorithm choice and clean class design over framework use.
 
-##  Areas I'm Interested In
+</td>
+</tr>
+</table>
+
+### `SYS_05` &nbsp; DGNL MAPSTUDY
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Product**
+
+- Web learning platform for students preparing for the Vietnamese Competency Assessment (ĐGNL).
+
+</td>
+<td width="50%" valign="top">
+
+**Stack**
+
+- HTML, CSS, JavaScript.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## System Design Approach
 
 ```text
-AI Engineering
-Artificial Intelligence
-Machine Learning
-Deep Learning
-Computer Vision
-Natural Language Processing
-Large Language Models
-Multimodal AI
-Information Retrieval
-Semantic Search
-Retrieval-Augmented Generation
-AI Agents
-Automation
-Backend Engineering
-Web Development
-Developer Tools
-EdTech
+Data  ->  Perception  ->  Reasoning  ->  Action  ->  Feedback
+  ^                                                     |
+  +-----------------------------------------------------+
 ```
 
----
+1. **Start with the failure case.** Define how the system should fail before defining how it should succeed.
+2. **Measure before optimizing.** A change without a number is an opinion.
+3. **Keep the model replaceable.** Models change monthly; interfaces and evaluation should not.
+4. **Ship small, then harden.** A working vertical slice beats a perfect design document.
 
-## Let's Connect
+<br/>
 
-Working on AI agents, RAG, computer vision, or multimodal systems? If you're building something interesting, feel free to reach out.
+## Learning Roadmap
 
----
+| Track | Status |
+| :-- | :-- |
+| Programming fundamentals, Git, REST APIs, Node.js backend | Completed |
+| Advanced backend architecture | In progress |
+| Machine learning and computer vision | In progress |
+| RAG and vector search | In progress |
+| AI agents in production | Planned |
+| Evaluation and deployment of AI systems | Planned |
 
-## ⭐ Thanks for visiting!
+<br/>
 
-```text
-The journey is long.
-The problems are hard.
-But that's exactly why it's worth building.
+## Goals for 2026
 
-Keep learning.
-Keep building.
-Keep improving.
-```
+- Ship Aura Robot from prototype to a reliable first release.
+- Understand AI systems below the API layer: training, inference, evaluation.
+- Build retrieval and agent systems that hold up under real usage.
+- Publish the work, with clear write-ups of what failed and why.
 
-<p align="center">
-  <b>© 2026 Phạm Quốc Cường</b>
-</p>
+<br/>
+
+## Open to Collaborate On
+
+Multimodal and agentic AI, desktop and home automation, applied computer vision, and developer tooling. If you are building something in these areas, reach out through the links above.
+
+<br/>
+
+<div align="center">
+
+<sub>Learn. Build. Break. Understand. Improve.</sub>
+
+<sub>© 2026 Phạm Quốc Cường</sub>
+
+</div>
