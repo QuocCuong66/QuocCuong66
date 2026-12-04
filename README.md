@@ -10,7 +10,7 @@
 
 ## Overview
 
-I am an AI engineer in training who builds systems that **see, listen, decide, and act**. My work centers on vision-language models, voice interfaces, and GUI automation, and on turning those pieces into software that does real work on a real computer.
+I am an AI engineer in training who builds systems that **see, listen, decide, and act**. My work centers on vision-language models, voice interfaces, and system automation, AI agent, and on turning those pieces into software that does real work on a real computer.
 
 I study Information Technology at HCMUTE and run **Aura Robot**, a company building an assistant that automates computer tasks and controls smart-home devices. I care less about demos and more about whether a system keeps working after the demo ends.
 
@@ -24,7 +24,7 @@ I study Information Technology at HCMUTE and run **Aura Robot**, a company build
 
 **Multimodal Agents**
 
-Agents that read the screen with vision-language models, take voice instructions, and execute actions through GUI automation.
+Agents that read and understand the screen with vision-language models, take voice instructions, and execute actions through GUI automation.
 
 </td>
 <td width="50%" valign="top">
@@ -38,7 +38,7 @@ Embedding-based search over private data with vector databases, grounded answers
 <tr>
 <td width="50%" valign="top">
 
-**Applied Machine Learning**
+**Applied Deep Learning**
 
 Training and evaluating models in PyTorch and TensorFlow, with a bias toward problems that have a measurable outcome.
 
@@ -67,172 +67,178 @@ Connecting software intelligence to physical devices through microcontrollers an
 
 <br/>
 
-## Featured Systems
+##  Featured Projects
 
-### `SYS_01` &nbsp; Aura Robot: Computer and Smart-Home Assistant
+###  DGNL MAPSTUDY
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A web-based learning platform designed to support students preparing for the **Vietnamese Competency Assessment (ĐGNL)**.
 
-**Perception and Control**
+**Focus:**
 
-- **Voice input:** spoken commands converted into structured tasks.
-- **Screen understanding:** vision-language models interpret what is on screen.
-- **GUI execution:** actions carried out through desktop automation.
+* + Learning resources
+* + Structured study experience
+* + Web application development
+* + Interactive user interface
 
-</td>
-<td width="50%" valign="top">
+**Technologies:** HTML • CSS • JavaScript • Web Development
 
-**Product Direction**
+---
 
-- **Smart-home control:** one assistant for the computer and connected devices.
-- **Company:** founded 08/10/2026, website at [aurarobot.id.vn](https://aurarobot.id.vn).
-- **Repo:** [`UI-Robot-Assistant`](https://github.com/QuocCuong66/UI-Robot-Assistant)
+###  AI & Intelligent Agent Projects
 
-</td>
-</tr>
-</table>
-
-### `SYS_02` &nbsp; Voice-Vision Desktop Agent
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Pipeline**
-
-- **Listen:** voice command captured and transcribed.
-- **See:** Gemini Vision reads the current screen state.
-- **Act:** the agent decides and executes the next GUI step.
-
-</td>
-<td width="50%" valign="top">
-
-**Why It Matters**
-
-- Works on any application with a visible interface, with no per-app integration.
-- Repo: [`application-assistant-`](https://github.com/QuocCuong66/application-assistant-)
-
-</td>
-</tr>
-</table>
-
-### `SYS_03` &nbsp; Fall and Stroke Warning System
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Scope**
-
-- Student research project at HCMUTE (NCKH 2027).
-- A monitoring model that raises early warnings for falls and stroke signs.
-
-</td>
-<td width="50%" valign="top">
-
-**Status**
-
-- Team project with a conference-level target.
-- Repo: [`Project-monitoring-model`](https://github.com/QuocCuong66/Project-monitoring-model)
-
-</td>
-</tr>
-</table>
-
-### `SYS_04` &nbsp; SmartRoute: Route Recommendation Engine
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Implementation**
-
-- C++17 console application.
-- Built for a Data Structures and Algorithms plus OOP course.
-
-</td>
-<td width="50%" valign="top">
-
-**Focus**
-
-- Algorithm choice and clean class design over framework use.
-
-</td>
-</tr>
-</table>
-
-### `SYS_05` &nbsp; DGNL MAPSTUDY
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Product**
-
-- Web learning platform for students preparing for the Vietnamese Competency Assessment (ĐGNL).
-
-</td>
-<td width="50%" valign="top">
-
-**Stack**
-
-- HTML, CSS, JavaScript.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## System Design Approach
+I'm exploring systems that combine:
 
 ```text
-Data  ->  Perception  ->  Reasoning  ->  Action  ->  Feedback
-  ^                                                     |
-  +-----------------------------------------------------+
+Computer Vision
+      ↓
+      AI
+      ↓
+Information Retrieval
+      ↓
+Decision Making
+      ↓
+Automation
 ```
 
-1. **Start with the failure case.** Define how the system should fail before defining how it should succeed.
-2. **Measure before optimizing.** A change without a number is an opinion.
-3. **Keep the model replaceable.** Models change monthly; interfaces and evaluation should not.
-4. **Ship small, then harden.** A working vertical slice beats a perfect design document.
+My current interests include:
 
-<br/>
+* AI-powered assistants
+* Computer Vision
+* Semantic Search
+* Vector Databases
+* Retrieval-Augmented Generation
+* AI Agents
+* Desktop Automation
+* Multimodal AI
 
-## Learning Roadmap
+---
 
-| Track | Status |
-| :-- | :-- |
-| Programming fundamentals, Git, REST APIs, Node.js backend | Completed |
-| Advanced backend architecture | In progress |
-| Machine learning and computer vision | In progress |
-| RAG and vector search | In progress |
-| AI agents in production | Planned |
-| Evaluation and deployment of AI systems | Planned |
+###  Automation Systems
 
-<br/>
+Building automation workflows that connect:
 
-## Goals for 2026
+```text
+Data
+ ↓
+AI Processing
+ ↓
+Decision
+ ↓
+Automation
+ ↓
+Result
+```
 
-- Ship Aura Robot from prototype to a reliable first release.
-- Understand AI systems below the API layer: training, inference, evaluation.
-- Build retrieval and agent systems that hold up under real usage.
-- Publish the work, with clear write-ups of what failed and why.
+I'm particularly interested in using AI to automate repetitive workflows and turn complex processes into reliable systems.
 
-<br/>
+---
 
-## Open to Collaborate On
+##  What I'm Learning
 
-Multimodal and agentic AI, desktop and home automation, applied computer vision, and developer tooling. If you are building something in these areas, reach out through the links above.
+```text
+                    SOFTWARE DEVELOPMENT
+                           │
+          ┌────────────────┼────────────────┐
+          ↓                ↓                ↓
+       Backend             AI           Automation
+          │                │                │
+      Node.js           LLMs           AI Agents
+      Express          Vision          Workflows
+      FastAPI          RAG             APIs
+      MongoDB          Embeddings      Integration
+```
 
-<br/>
+---
 
-<div align="center">
+##  My Development Philosophy
 
-<sub>Learn. Build. Break. Understand. Improve.</sub>
+> **Build first. Understand deeply. Improve continuously.**
 
-<sub>© 2026 Phạm Quốc Cường</sub>
+I believe the fastest way to grow as a developer is not to memorize technologies, but to **build real systems, encounter real problems, and understand why things work**.
 
-</div>
+Every project is an opportunity to learn something new.
+
+```text
+Idea
+ ↓
+Prototype
+ ↓
+Problem
+ ↓
+Debug
+ ↓
+Understand
+ ↓
+Improve
+ ↓
+Ship 
+```
+
+---
+
+##  GitHub Activity
+
+I use GitHub not only as a place to store code, but as a record of my learning journey.
+
+```text
+Projects → Experiments → Open Source → Learning → Growth
+```
+
+---
+
+##  2026 Goals
+
+* + Understand AI systems and Become a stronger AI engineer 
+* + Build practical AI applications
+* + Explore semantic search and information retrieval
+* + Build reliable automation systems
+* + Create projects that solve real problems
+* + Become a better problem solver and system designer
+
+---
+
+##  Areas I'm Interested In
+
+```text
+AI Engineering
+Artificial Intelligence
+Machine Learning
+Computer Vision
+Natural Language Processing
+Information Retrieval
+Semantic Search
+AI Agents
+Automation
+Backend Engineering
+Web Development
+Developer Tools
+EdTech
+```
+
+---
+
+##  Let's Connect
+If you're working on something interesting, feel free to reach out.
+
+---
+---
+## Contact with me:
+<b> GMAIL: </b> hungcuonganuyen3@gmail.com
+<b> PHONE: </b> 0797479575
+---
+
+## ⭐ Thanks for visiting!
+
+```text
+The journey is long.
+The problems are hard.
+But that's exactly why it's worth building.
+
+Keep learning.
+Keep building.
+Keep improving. 
+```
+
+<p align="center">
+  <b>© 2026 Phạm Quốc Cường</b>
+</p>
