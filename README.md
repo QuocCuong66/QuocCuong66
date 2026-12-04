@@ -211,10 +211,6 @@ Projects → Experiments → Open Source → Learning → Growth
 ```
 
 ---
-
-##  Let's Connect
-If you're working on something interesting, feel free to reach out.
----
 ## Contact with me:
 
 GMAIL:  hungcuonganuyen3@gmail.com
