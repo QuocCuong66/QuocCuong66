@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="hero.svg" alt="Phạm Quốc Cường, AI Engineer" width="100%"/>
-
+<br/>
 <img src="strip.svg" alt="Focus, core stack, venture" width="100%"/>
 
 </div>
@@ -61,12 +61,9 @@ Connecting software intelligence to physical devices through microcontrollers an
 | :-- | :-- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=555&color=F7DF1E) |
 | **ML / Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&labelColor=555&color=FFD21E) |
-| **LLM and Agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square) |
-| **Vector Search** | ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) |
-| **Automation** | ![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-3776AB?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square) |
+| **LLM and Agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) |
 | **Backend and Data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square) |
-| **Robotics / IoT** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square) |
-| **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&labelColor=555&color=46E3B7) |
 
 <br/>
 
