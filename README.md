@@ -2,14 +2,6 @@
 
 <img src="hero.svg" alt="Phạm Quốc Cường, AI Engineer" width="100%"/>
 
-<br/>
-
-<a href="https://github.com/QuocCuong66"><img src="https://img.shields.io/badge/GITHUB-QuocCuong66-181717?style=for-the-badge" alt="GitHub"/></a>
-<a href="https://aurarobot.id.vn"><img src="https://img.shields.io/badge/WEBSITE-aurarobot.id.vn-0ea5e9?style=for-the-badge" alt="Website"/></a>
-<a href="mailto:quoccuong@aurarobot.id.vn"><img src="https://img.shields.io/badge/EMAIL-quoccuong@aurarobot.id.vn-0f766e?style=for-the-badge" alt="Email"/></a>
-
-<br/><br/>
-
 <img src="strip.svg" alt="Focus, core stack, venture" width="100%"/>
 
 </div>
