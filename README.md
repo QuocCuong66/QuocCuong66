@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Phạm Quốc Cường
+<div align="center"> <img src="assets/hero.svg" alt="Phạm Quốc Cường, AI Engineer" width="100%"/> <br/>
 
 ### AI Engineer in Training • Software Developer • Builder
 
@@ -12,15 +12,15 @@ My direction is clear: become an **AI Engineer** who can design, train, evaluate
 
 ---
 
-## 🚀 About Me
+## About Me
 
-* 🧠 Studying and building **LLM, Vision-Language Model, and RAG** based applications
-* 🤖 Designing **AI agents** that reason, use tools, and complete real tasks
-* 👁️ Working with **Computer Vision and Multimodal AI** (screen understanding, voice, images)
-* 🔎 Using **vector databases and embeddings** for semantic search and grounded answers
-* 💻 Backend and web foundation in **Python, Node.js, FastAPI** to deploy AI as real products
-* 🎯 Long-term goal: build meaningful products powered by AI
-* 📚 Always curious about how AI can solve real problems
+* + Studying and building **LLM, Vision-Language Model, and RAG** based applications
+* + Designing **AI agents** that reason, use tools, and complete real tasks
+* + Working with **Computer Vision and Multimodal AI** (screen understanding, voice, images)
+* + Using **vector databases and embeddings** for semantic search and grounded answers
+* + Backend and web foundation in **Python, Node.js, FastAPI** to deploy AI as real products
+* + Long-term goal: build meaningful products powered by AI
+* + Always curious about how AI can solve real problems
 
 ```text
 Learn → Build → Break → Understand → Improve → Repeat
@@ -28,7 +28,7 @@ Learn → Build → Break → Understand → Improve → Repeat
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -49,12 +49,7 @@ Learn → Build → Break → Understand → Improve → Repeat
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-
-### Vector Databases & Retrieval
-
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
 
 ### Web & Backend (to ship AI products)
 
@@ -72,7 +67,7 @@ Learn → Build → Break → Understand → Improve → Repeat
 
 ---
 
-### 🧩 AI Focus Areas
+### AI Focus Areas
 
 * AI-powered assistants and copilots
 * Computer Vision and Vision-Language Models
@@ -84,9 +79,9 @@ Learn → Build → Break → Understand → Improve → Repeat
 
 ---
 
-## 🔥 Featured Projects
+##  Featured Projects
 
-### 🤖 AI & Intelligent Agent Projects
+### + AI & Intelligent Agent Projects
 
 Systems that perceive, reason, and act. This is the core of my work:
 
@@ -112,7 +107,7 @@ My current focus:
 
 ---
 
-### ⚡ Automation Systems
+###  Automation Systems
 
 AI-driven workflows that connect:
 
@@ -132,22 +127,22 @@ I use AI to automate repetitive workflows and turn complex processes into reliab
 
 ---
 
-### 🗺️ DGNL MAPSTUDY
+###  DGNL MAPSTUDY
 
 A web-based learning platform designed to support students preparing for the **Vietnamese Competency Assessment (ĐGNL)**, and a testbed for bringing AI into education.
 
 **Focus:**
 
-* 📚 Learning resources
-* 🧭 Structured study experience
-* 🌐 Web application development
-* 🎨 Interactive user interface
+* + Learning resources
+* + Structured study experience
+* + Web application development
+* + Interactive user interface
 
 **Technologies:** HTML • CSS • JavaScript • Web Development
 
 ---
 
-## 🧠 What I'm Learning
+## What I'm Learning
 
 ```text
                          AI ENGINEERING
@@ -173,7 +168,7 @@ A web-based learning platform designed to support students preparing for the **V
 
 ---
 
-## 🏗️ My Development Philosophy
+##  My Development Philosophy
 
 > **Build first. Understand deeply. Improve continuously.**
 
@@ -194,12 +189,12 @@ Understand
  ↓
 Improve
  ↓
-Ship 🚀
+Ship 
 ```
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 I use GitHub not only as a place to store code, but as a record of my learning journey.
 
@@ -209,19 +204,19 @@ Projects → Experiments → Open Source → Learning → Growth
 
 ---
 
-## 🎯 2026 Goals
+##  2026 Goals
 
-* 🧠 Understand AI systems below the API layer and grow into a strong AI engineer
-* 🤖 Build practical AI applications and agents that people actually use
-* 🔎 Go deep on semantic search, RAG, and information retrieval
-* 👁️ Strengthen Computer Vision and multimodal AI skills
-* ⚙️ Build reliable, well-evaluated AI automation systems
-* 🌍 Create projects that solve real problems
-* 📈 Become a better problem solver and system designer
+* + Understand AI systems below the API layer and grow into a strong AI engineer
+* + Build practical AI applications and agents that people actually use
+* + Go deep on semantic search, RAG, and information retrieval
+* + Strengthen Computer Vision and multimodal AI skills
+* + Build reliable, well-evaluated AI automation systems
+* + Create projects that solve real problems
+* + Become a better problem solver and system designer
 
 ---
 
-## 💡 Areas I'm Interested In
+##  Areas I'm Interested In
 
 ```text
 AI Engineering
@@ -245,7 +240,7 @@ EdTech
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 Working on AI agents, RAG, computer vision, or multimodal systems? If you're building something interesting, feel free to reach out.
 
