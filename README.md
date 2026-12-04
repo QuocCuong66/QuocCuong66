@@ -1,158 +1,112 @@
-<div align="center"> <img src="banner.png" alt="Phạm Quốc Cường, AI Engineer" width="100%"/> <br/>
+<div align="center">
+  <img src="banner.png" alt="Phạm Quốc Cường — AI Engineer" width="100%" />
 
-<a href="https://github.com/QuocCuong66"><img src="https://img.shields.io/badge/GITHUB-QuocCuong66-181717?style=for-the-badge" alt="GitHub"/></a> <a href="https://aurarobot.id.vn"><img src="https://img.shields.io/badge/WEBSITE-aurarobot.id.vn-0ea5e9?style=for-the-badge" alt="Website"/></a> <a href="mailto:quoccuong@aurarobot.id.vn"><img src="https://img.shields.io/badge/EMAIL-quoccuong@aurarobot.id.vn-0f766e?style=for-the-badge" alt="Email"/></a>
+  <p>
+    <a href="https://github.com/QuocCuong66"><img src="https://img.shields.io/badge/GitHub-QuocCuong66-181717?style=for-the-badge&logo=github" alt="GitHub: QuocCuong66" /></a>
+    <a href="https://aurarobot.id.vn"><img src="https://img.shields.io/badge/Website-Aura%20Robot-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Aura Robot website" /></a>
+    <a href="mailto:quoccuong@aurarobot.id.vn"><img src="https://img.shields.io/badge/Email-Contact-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Phạm Quốc Cường" /></a>
+  </p>
 
-<br/><br/>
+  <p><strong>Building AI that can see, listen, reason, and take action.</strong></p>
+  <p><em>Multimodal AI · Voice interfaces · GUI automation · Robotics</em></p>
+</div>
 
-<img src="assets/strip.svg" alt="Focus, core stack, venture" width="100%"/> </div> <br/>
-Overview
+---
 
-I am an AI engineer in training who builds systems that see, listen, decide, and act. My work centers on vision-language models, voice interfaces, and GUI automation, and on turning those pieces into software that does real work on a real computer.
+## About me
 
-I study Information Technology at HCMUTE and run Aura Robot, a company building an assistant that automates computer tasks and controls smart-home devices. I care less about demos and more about whether a system keeps working after the demo ends.
+I'm an AI engineer in training and an Information Technology student at **HCMUTE**. I build practical systems with vision-language models, voice interfaces, and GUI automation—and work to make them useful beyond a demo.
 
-<br/>
-Engineering Focus
-<table> <tr> <td width="50%" valign="top">
+I'm also building **Aura Robot**, an assistant for automating computer tasks and controlling smart-home devices. I care about reliability, measurable outcomes, and what happens when a system meets real-world edge cases.
 
-Multimodal Agents
+## What I work on
 
-Agents that read the screen with vision-language models, take voice instructions, and execute actions through GUI automation.
+| Area | Focus |
+| --- | --- |
+| **Multimodal agents** | Voice instructions, screen understanding, and GUI actions combined into practical workflows. |
+| **Retrieval and reasoning** | Embedding-based search, vector databases, grounded answers with RAG, and graph-based agent workflows. |
+| **Applied machine learning** | Training and evaluating models with PyTorch and TensorFlow, guided by measurable results. |
+| **Edge and robotics** | Connecting software to microcontrollers, smart-home devices, and physical environments. |
 
-</td> <td width="50%" valign="top">
+## Technical toolkit
 
-Retrieval and Reasoning
+| Domain | Technologies and concepts |
+| --- | --- |
+| **Languages** | Python, C++17, JavaScript |
+| **Machine learning** | PyTorch, TensorFlow, computer vision |
+| **LLMs and agents** | Vision-language models, Gemini Vision, RAG, agent workflows |
+| **Search and data** | Embeddings, vector databases, REST APIs |
+| **Automation** | Voice interfaces, desktop GUI automation, smart-home control |
+| **Backend and tooling** | Node.js, Git |
+| **Robotics and IoT** | Microcontrollers, connected devices, smart-home protocols |
 
-Embedding-based search over private data with vector databases, grounded answers with RAG, and agent workflows built as explicit graphs.
+## Featured projects
 
-</td> </tr> <tr> <td width="50%" valign="top">
+### Aura Robot — Computer and smart-home assistant
 
-Applied Machine Learning
+An assistant that brings computer automation and connected-device control into one experience.
 
-Training and evaluating models in PyTorch and TensorFlow, with a bias toward problems that have a measurable outcome.
+- **Perception:** Captures voice instructions and interprets the computer screen with vision-language models.
+- **Action:** Turns requests into structured tasks and carries them out through desktop automation.
+- **Direction:** Building toward a reliable assistant for both computers and smart-home devices.
+- **Project:** [Robot-Assistant](https://github.com/QuocCuong66/Robot-Assistant) · [Website](https://aurarobot.id.vn)
 
-</td> <td width="50%" valign="top">
+### Voice–vision desktop agent
 
-Edge and Robotics
+A desktop agent that listens to a voice command, uses Gemini Vision to understand the current screen, and chooses and executes the next GUI step. Its goal is to work across applications through their visible interfaces, without requiring a separate integration for each one.
 
-Connecting software intelligence to physical devices through microcontrollers and smart-home protocols.
+### Fall and stroke warning system
 
-</td> </tr> </table> <br/>
-Technical Stack
-Domain	Tools
-Languages	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-ML / Deep Learning	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-LLM and Agents	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-Vector Search	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-Automation	Hiện hình ảnh Hiện hình ảnh
-Backend and Data	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-Robotics / IoT	Hiện hình ảnh Hiện hình ảnh
-Tooling	Hiện hình ảnh Hiện hình ảnh Hiện hình ảnh
-<br/>
-Featured Systems
-SYS_01   Aura Robot: Computer and Smart-Home Assistant
-<table> <tr> <td width="50%" valign="top">
+A student research project at HCMUTE focused on monitoring and early warnings for falls and signs of stroke. The team is working toward a conference-level outcome.
 
-Perception and Control
+- **Project:** [Project-monitoring-model](https://github.com/QuocCuong66/Project-monitoring-model)
 
-Voice input: spoken commands converted into structured tasks.
-Screen understanding: vision-language models interpret what is on screen.
-GUI execution: actions carried out through desktop automation.
-</td> <td width="50%" valign="top">
+### SmartRoute — Route recommendation engine
 
-Product Direction
+A C++17 console application developed for coursework in data structures, algorithms, and object-oriented programming. The focus is on selecting suitable algorithms and keeping the class design clear.
 
-Smart-home control: one assistant for the computer and connected devices.
-Company: founded 08/10/2026, website at aurarobot.id.vn.
-Repo: UI-Robot-Assistant
-</td> </tr> </table>
-SYS_02   Voice-Vision Desktop Agent
-<table> <tr> <td width="50%" valign="top">
+### ĐGNL MAPSTUDY
 
-Pipeline
+A web-based learning platform for students preparing for Vietnam's Competency Assessment exam, built with HTML, CSS, and JavaScript.
 
-Listen: voice command captured and transcribed.
-See: Gemini Vision reads the current screen state.
-Act: the agent decides and executes the next GUI step.
-</td> <td width="50%" valign="top">
+## How I approach system design
 
-Why It Matters
+```text
+Data → Perception → Reasoning → Action → Feedback
+  ↑                                           │
+  └───────────────────────────────────────────┘
+```
 
-Works on any application with a visible interface, with no per-app integration.
-Repo: application-assistant-
-</td> </tr> </table>
-SYS_03   Fall and Stroke Warning System
-<table> <tr> <td width="50%" valign="top">
+- **Start with failure cases.** Decide how the system should fail before deciding how it should succeed.
+- **Measure before optimizing.** A change without a measurement is only an opinion.
+- **Keep models replaceable.** Models evolve quickly; interfaces and evaluations should remain useful.
+- **Ship small, then harden.** A working vertical slice beats a perfect design document.
 
-Scope
+## Learning roadmap
 
-Student research project at HCMUTE (NCKH 2027).
-A monitoring model that raises early warnings for falls and stroke signs.
-</td> <td width="50%" valign="top">
+| Topic | Status |
+| --- | --- |
+| Programming fundamentals, Git, REST APIs, and Node.js backend | Completed |
+| Advanced backend architecture | In progress |
+| Machine learning and computer vision | In progress |
+| RAG and vector search | In progress |
+| AI agents in production | Planned |
+| Evaluation and deployment of AI systems | Planned |
 
-Status
+## Goals for 2026
 
-Team project with a conference-level target.
-Repo: Project-monitoring-model
-</td> </tr> </table>
-SYS_04   SmartRoute: Route Recommendation Engine
-<table> <tr> <td width="50%" valign="top">
+- Take Aura Robot from prototype to a reliable first release.
+- Understand AI systems below the API layer: training, inference, and evaluation.
+- Build retrieval and agent systems that hold up under real usage.
+- Share the work, including clear write-ups of what failed and why.
 
-Implementation
+## Let's collaborate
 
-C++17 console application.
-Built for a Data Structures and Algorithms plus OOP course.
-</td> <td width="50%" valign="top">
+I'm interested in multimodal and agentic AI, desktop and home automation, applied computer vision, and developer tooling. If you're working on something in these areas, [get in touch](mailto:quoccuong@aurarobot.id.vn).
 
-Focus
-
-Algorithm choice and clean class design over framework use.
-</td> </tr> </table>
-SYS_05   DGNL MAPSTUDY
-<table> <tr> <td width="50%" valign="top">
-
-Product
-
-Web learning platform for students preparing for the Vietnamese Competency Assessment (ĐGNL).
-</td> <td width="50%" valign="top">
-
-Stack
-
-HTML, CSS, JavaScript.
-</td> </tr> </table> <br/>
-System Design Approach
-text
-Data  ->  Perception  ->  Reasoning  ->  Action  ->  Feedback
-  ^                                                     |
-  +-----------------------------------------------------+
-Start with the failure case. Define how the system should fail before defining how it should succeed.
-Measure before optimizing. A change without a number is an opinion.
-Keep the model replaceable. Models change monthly; interfaces and evaluation should not.
-Ship small, then harden. A working vertical slice beats a perfect design document.
-<br/>
-Learning Roadmap
-Track	Status
-Programming fundamentals, Git, REST APIs, Node.js backend	Completed
-Advanced backend architecture	In progress
-Machine learning and computer vision	In progress
-RAG and vector search	In progress
-AI agents in production	Planned
-Evaluation and deployment of AI systems	Planned
-<br/>
-Goals for 2026
-Ship Aura Robot from prototype to a reliable first release.
-Understand AI systems below the API layer: training, inference, evaluation.
-Build retrieval and agent systems that hold up under real usage.
-Publish the work, with clear write-ups of what failed and why.
-<br/>
-Open to Collaborate On
-
-Multimodal and agentic AI, desktop and home automation, applied computer vision, and developer tooling. If you are building something in these areas, reach out through the links above.
-
-<br/> <div align="center">
-
-<sub>Learn. Build. Break. Understand. Improve.</sub>
-
-<sub>© 2026 Phạm Quốc Cường</sub>
-
+<div align="center">
+  <br />
+  <sub>Learn. Build. Break. Understand. Improve.</sub>
+  <br />
+  <sub>© 2026 Phạm Quốc Cường</sub>
 </div>
